@@ -1,0 +1,17 @@
+{
+  "item.mobrelics.staffofevocation": "Staff of Evocation",
+  "item.mobrelics.evoker_platypus_spawn_egg": "Evoker Platypus Spawn Egg",
+  "creativemodetab.mob_tab": "Mob Relics",
+  "item.mobrelics.villagermeat": "Villager Meat",
+  "item.mobrelics.evokercharm": "Evoker Charm",
+  "creativetab.mobrelics_tab": "Mob Relics",
+  "block.mobrelics.villagermeatblock": "Villager Meat Block",
+  "block.mobrelics.beefblock": "Raw Beef Block",
+  "block.mobrelics.enderiteore": "Enderite Ore",
+  "item.mobrelics.enderite": "Enderite Ingot",
+  "item.mobrelics.rawenderite": "Raw Enderite",
+  "item.mobrelics.enderitescrap": "Enderite Scrap",
+  "block.mobrelics.enderiteblock": "Enderite Block",
+  "tooltip.mobrelics.evokercharm.tooltip": "Gives Bad Omen When Held",
+  "tooltip.mobrelics.staffofevocation.tooltip": "Wield the Power of the Evoker"
+}

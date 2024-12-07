@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "mobrelics:beefblock"
+    }
+  ],
+  "result": {
+    "item": "minecraft:beef",
+    "count": 9
+  }
+}
