@@ -1,22 +1,47 @@
-[06Dec2024 19:49:55.746] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\conno\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.3.12, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, mobrelics, --all, --output, C:\Users\conno\Downloads\forge-1.20.1-47.3.12-mdk\src\generated\resources, --existing, C:\Users\conno\Downloads\forge-1.20.1-47.3.12-mdk\src\main\resources]
-[06Dec2024 19:49:55.752] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.13 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
-[06Dec2024 19:49:55.880] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
-[06Dec2024 19:49:55.937] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/conno/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
-[06Dec2024 19:49:56.212] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\conno\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.3.12\f6b9f7f45e33548b47f78d9f54c7b4eb1e94e9bd\javafmllanguage-1.20.1-47.3.12.jar is missing mods.toml file
-[06Dec2024 19:49:56.215] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\conno\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.3.12\81de74e1180787af25604b6ecb3728fc485bd3c7\lowcodelanguage-1.20.1-47.3.12.jar is missing mods.toml file
-[06Dec2024 19:49:56.218] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\conno\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.3.12\1ff4ed058e0774b82d8da352d9e051e6d2a154eb\mclanguage-1.20.1-47.3.12.jar is missing mods.toml file
-[06Dec2024 19:49:56.221] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\conno\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.3.12\9a4d9f99e106aa2358cdbe6777921855d353371\fmlcore-1.20.1-47.3.12.jar is missing mods.toml file
-[06Dec2024 19:49:56.381] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 1 dependencies adding them to mods collection
-[06Dec2024 19:49:57.604] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
-[06Dec2024 19:49:57.606] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\conno\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, mobrelics, --all, --output, C:\Users\conno\Downloads\forge-1.20.1-47.3.12-mdk\src\generated\resources, --existing, C:\Users\conno\Downloads\forge-1.20.1-47.3.12-mdk\src\main\resources]
-[06Dec2024 19:49:57.984] [main/INFO] [mixin/]: Remapping refMap geckolib.refmap.json using C:\Users\conno\Downloads\forge-1.20.1-47.3.12-mdk\build\createSrgToMcp\output.srg
-[06Dec2024 19:49:58.321] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [mobrelics]
-[06Dec2024 19:50:02.634] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.3.12, for MC 1.20.1 with MCP 20230612.114412
-[06Dec2024 19:50:02.635] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.3.12 Initialized
-[06Dec2024 19:50:02.700] [modloading-worker-0/WARN] [software.bernie.geckolib.GeckoLib/]: Minecraft.getInstance() was null, could not register reload listeners
-[06Dec2024 19:50:03.109] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/conno/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.3.12_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.3.12_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
-[06Dec2024 19:50:03.109] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/conno/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.3.12_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.3.12_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
-[06Dec2024 19:50:03.287] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: mobrelics
-[06Dec2024 19:50:03.303] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: mobrelics finished after 14 ms
-[06Dec2024 19:50:03.303] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 15 ms
-[06Dec2024 19:50:03.307] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 1, old count: 1, new count: 2, removed stale: 0, written: 0
+[12Mar2025 17:16:41.869] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\conno\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.3.12, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, mobrelics, --all, --output, C:\Users\conno\Downloads\forge-1.20.1-47.3.12-mdk\src\generated\resources, --existing, C:\Users\conno\Downloads\forge-1.20.1-47.3.12-mdk\src\main\resources, --mixin.config, mixins.mobrelics.json]
+[12Mar2025 17:16:41.884] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.13 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[12Mar2025 17:16:42.086] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
+[12Mar2025 17:16:42.143] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/conno/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
+[12Mar2025 17:16:42.545] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\conno\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.3.12\f6b9f7f45e33548b47f78d9f54c7b4eb1e94e9bd\javafmllanguage-1.20.1-47.3.12.jar is missing mods.toml file
+[12Mar2025 17:16:42.551] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\conno\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.3.12\81de74e1180787af25604b6ecb3728fc485bd3c7\lowcodelanguage-1.20.1-47.3.12.jar is missing mods.toml file
+[12Mar2025 17:16:42.555] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\conno\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.3.12\1ff4ed058e0774b82d8da352d9e051e6d2a154eb\mclanguage-1.20.1-47.3.12.jar is missing mods.toml file
+[12Mar2025 17:16:42.559] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\conno\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.3.12\9a4d9f99e106aa2358cdbe6777921855d353371\fmlcore-1.20.1-47.3.12.jar is missing mods.toml file
+[12Mar2025 17:16:42.736] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 1 dependencies adding them to mods collection
+[12Mar2025 17:16:44.455] [main/WARN] [mixin/]: Compatibility level JAVA_17 specified by mixins.mobrelics.json is higher than the maximum level supported by this version of mixin (JAVA_13).
+[12Mar2025 17:16:44.456] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[12Mar2025 17:16:44.463] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\conno\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, mobrelics, --all, --output, C:\Users\conno\Downloads\forge-1.20.1-47.3.12-mdk\src\generated\resources, --existing, C:\Users\conno\Downloads\forge-1.20.1-47.3.12-mdk\src\main\resources]
+[12Mar2025 17:16:44.553] [main/INFO] [mixin/]: Attempting to load Fernflower decompiler (Threaded mode)
+[12Mar2025 17:16:44.554] [main/INFO] [mixin/]: Fernflower could not be loaded, exported classes will not be decompiled. NoClassDefFoundError: org/jetbrains/java/decompiler/main/extern/IResultSaver
+[12Mar2025 17:16:44.565] [main/INFO] [mixin/]: Preparing mixins for MixinEnvironment[DEFAULT]
+[12Mar2025 17:16:44.565] [main/INFO] [mixin/]: Selecting config mixins.mobrelics.json
+[12Mar2025 17:16:44.568] [main/WARN] [mixin/]: Reference map 'mixins.mobrelics.refmap.json' for mixins.mobrelics.json could not be read. If this is a development environment you can ignore this message
+[12Mar2025 17:16:44.569] [main/INFO] [mixin/]: Selecting config geckolib.mixins.json
+[12Mar2025 17:16:44.893] [main/INFO] [mixin/]: Remapping refMap geckolib.refmap.json using C:\Users\conno\Downloads\forge-1.20.1-47.3.12-mdk\build\createSrgToMcp\output.srg
+[12Mar2025 17:16:44.893] [main/INFO] [mixin/]: Preparing mixins.mobrelics.json (5)
+[12Mar2025 17:16:45.017] [main/INFO] [mixin/]: Preparing geckolib.mixins.json (1)
+[12Mar2025 17:16:45.057] [main/INFO] [mixin/]: Prepared 6 mixins in 0.491 sec (81.8ms avg) (0ms load, 0ms transform, 0ms plugin)
+[12Mar2025 17:16:45.390] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [mobrelics]
+[12Mar2025 17:16:48.709] [main/INFO] [mixin/]: Mixing EndermanMixin from mixins.mobrelics.json into net.minecraft.world.entity.monster.EnderMan
+[12Mar2025 17:16:49.642] [main/INFO] [mixin/]: Mixing ParticleCancelMixin from mixins.mobrelics.json into net.minecraft.world.effect.MobEffectInstance
+[12Mar2025 17:16:49.642] [main/WARN] [mixin/]: @Shadow target mixins.mobrelics.json:ParticleCancelMixin::effect is final but shadow is not decorated with @Final
+[12Mar2025 17:16:51.064] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.3.12, for MC 1.20.1 with MCP 20230612.114412
+[12Mar2025 17:16:51.065] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.3.12 Initialized
+[12Mar2025 17:16:51.085] [modloading-worker-0/INFO] [mixin/]: Mixing PossessionInputMixin from mixins.mobrelics.json into net.minecraft.client.player.LocalPlayer
+[12Mar2025 17:16:51.087] [modloading-worker-0/WARN] [mixin/]: @Shadow field mixins.mobrelics.json:PossessionInputMixin::input is decorated with @Final but target is not final
+[12Mar2025 17:16:51.169] [modloading-worker-0/WARN] [software.bernie.geckolib.GeckoLib/]: Minecraft.getInstance() was null, could not register reload listeners
+[12Mar2025 17:16:51.769] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/conno/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.3.12_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.3.12_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[12Mar2025 17:16:51.769] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/conno/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.3.12_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.3.12_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[12Mar2025 17:16:51.992] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: mobrelics
+[12Mar2025 17:16:52.049] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: mobrelics finished after 56 ms
+[12Mar2025 17:16:52.050] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
+[12Mar2025 17:16:52.124] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 74 ms
+[12Mar2025 17:16:52.124] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: mobrelics
+[12Mar2025 17:16:52.336] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: mobrelics finished after 210 ms
+[12Mar2025 17:16:52.336] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id mobrelics
+[12Mar2025 17:16:52.357] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id mobrelics finished after 21 ms
+[12Mar2025 17:16:52.357] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:item mod id mobrelics
+[12Mar2025 17:16:52.360] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:item mod id mobrelics finished after 2 ms
+[12Mar2025 17:16:52.360] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Registries
+[12Mar2025 17:16:52.379] [main/INFO] [net.minecraft.data.DataGenerator/]: Registries finished after 17 ms
+[12Mar2025 17:16:52.379] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 387 ms
+[12Mar2025 17:16:52.398] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 143, old count: 143, new count: 144, removed stale: 0, written: 0

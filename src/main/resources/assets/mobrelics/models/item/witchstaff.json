@@ -1,0 +1,24 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forge:separate_transforms",
+  "overrides": [
+  {
+    "predicate": { "witchstaff1": 1 },
+    "model": "mobrelics:item/witchstaff1"
+  }
+],
+  "base": {
+    "parent": "mobrelics:item/witchstaff_3d"
+    },
+  "perspectives": {
+    "gui": {
+      "parent": "mobrelics:item/witchstaff_2d"
+    },
+    "ground": {
+      "parent": "mobrelics:item/witchstaff_2d"
+    },
+    "fixed": {
+      "parent": "mobrelics:item/witchstaff_2d"
+    }
+  }
+}

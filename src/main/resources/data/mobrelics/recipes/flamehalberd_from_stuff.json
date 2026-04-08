@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "C": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "pattern": [
+    "BBB",
+    "BCB",
+    " C "
+  ],
+  "result": {
+    "item": "mobrelics:flamehalberd"
+  },
+  "show_notification": true
+}

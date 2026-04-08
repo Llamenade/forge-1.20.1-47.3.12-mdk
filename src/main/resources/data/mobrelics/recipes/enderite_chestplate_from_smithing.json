@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "mobrelics:enderite"
+  },
+  "base": {
+    "item": "minecraft:netherite_chestplate"
+  },
+  "result": {
+    "item": "mobrelics:enderite_chestplate"
+  },
+  "template": {
+    "item": "mobrelics:enderiteupgrade"
+  }
+}

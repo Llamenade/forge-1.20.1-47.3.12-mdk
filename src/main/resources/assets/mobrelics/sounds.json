@@ -1,0 +1,14 @@
+{
+  "bubblesounds": {
+    "subtitles": "sounds.mobrelics.bubblesounds",
+    "sounds": [
+      "mobrelics:bubble_1"
+    ]
+  },
+  "bubblesounds1": {
+    "subtitles": "sounds.mobrelics.bubblesounds1",
+    "sounds": [
+      "mobrelics:bubble_0"
+    ]
+  }
+}

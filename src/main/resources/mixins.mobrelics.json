@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_17",
+  "package": "com.llamenade.mobrelics.mixin",
+  "refmap": "mixins.mobrelics.refmap.json",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "EndermanMixin",
+    "ParticleCancelMixin"
+  ],
+  "client": [],
+  "server": []
+}

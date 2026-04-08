@@ -5,26 +5,25 @@ import com.llamenade.mobrelics.entity.custom.EvokerPlatypusEntity;
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.resources.ResourceLocation;
-import software.bernie.geckolib.model.GeoModel;
-import software.bernie.geckolib.renderer.GeoEntityRenderer;
 
-public class EvokerPlatypusRenderer extends GeoEntityRenderer<EvokerPlatypusEntity> {
-    public EvokerPlatypusRenderer(EntityRendererProvider.Context renderManager) {
-        super(renderManager, new EvokerPlatypusModel());
+public class EvokerPlatypusRenderer extends MobRenderer<EvokerPlatypusEntity, EvokerpModel<EvokerPlatypusEntity>> {
+    public EvokerPlatypusRenderer(EntityRendererProvider.Context pContext) {
+        super(pContext, new EvokerpModel<>(pContext.bakeLayer(ModModelLayers.EVOKERPLATYPUS_LAYER)),2f);
     }
 
     @Override
-    public ResourceLocation getTextureLocation(EvokerPlatypusEntity animatable) {
+    public ResourceLocation getTextureLocation(EvokerPlatypusEntity pEntity) {
         return new ResourceLocation(MobRelics.MODID, "textures/entity/evokerplatypus.png");
     }
 
     @Override
-    public void render(EvokerPlatypusEntity entity, float entityYaw, float partialTick, PoseStack poseStack, MultiBufferSource bufferSource, int packedLight) {
-
-        if(entity.isBaby()) {
-            poseStack.scale(0.4f, 0.4f, 0.4f);
+    public void render(EvokerPlatypusEntity pEntity, float pEntityYaw, float pPartialTicks, PoseStack pMatrixStack, MultiBufferSource pBuffer, int pPackedLight) {
+        if(pEntity.isBaby()) {
+            pMatrixStack.scale(0.5f,0.5f,0.5f);
         }
-        super.render(entity, entityYaw, partialTick, poseStack, bufferSource, packedLight);
+
+        super.render(pEntity, pEntityYaw, pPartialTicks, pMatrixStack, pBuffer, pPackedLight);
     }
 }

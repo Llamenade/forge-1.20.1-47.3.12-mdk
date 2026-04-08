@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:hay_block"
+    },
+    "F": {
+      "item": "minecraft:nether_star"
+    },
+    "C": {
+      "item": "minecraft:glass_bottle"
+    },
+    "D": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "BFB",
+    "BCB",
+    " D "
+  ],
+  "result": {
+    "item": "mobrelics:witchstaff"
+  },
+  "show_notification": true
+}

@@ -6,6 +6,7 @@ import net.minecraft.resources.ResourceLocation;
 import software.bernie.geckolib.model.GeoModel;
 
 public class AnimatedItemModel extends GeoModel<AnimatedItem> {
+
     @Override
     public ResourceLocation getModelResource(AnimatedItem animatedItem) {
         return new ResourceLocation(MobRelics.MODID,"geo/staffofe1.geo.json");

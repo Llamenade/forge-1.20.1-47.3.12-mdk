@@ -10,6 +10,7 @@ import net.minecraft.client.resources.model.ModelResourceLocation;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
@@ -110,11 +111,16 @@ public class AnimatedItem extends Item implements GeoItem {
     @Override
     public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
         if (player.isShiftKeyDown()) { // Check if the player is holding shift
-            if (!level.isClientSide) { // We only want to do the spawning logic on the server side
-                spawnTamedVexes(level, player);
+            if (!level.isClientSide && player instanceof ServerPlayer serverPlayer) {
+                if (!serverPlayer.getCooldowns().isOnCooldown(this)) {// We only want to do the spawning logic on the server side
+                    spawnTamedVexes(level, player);
+
+                        serverPlayer.getCooldowns().addCooldown(this, 600);
+
+                }
             }
         }
-
+        
             if (level.isClientSide) { // Ensure that particles are drawn on the client side
                 // Perform a ray trace
                 Entity targetEntity = getEntityPlayerIsLookingAt(player, level, 20.0); // 20-block range
@@ -128,6 +134,7 @@ public class AnimatedItem extends Item implements GeoItem {
                 // Perform the server-side logic for handling the entity
                 Entity targetEntity = getEntityPlayerIsLookingAt(player, level, 20.0); // 20-block range
                 if (targetEntity != null) {
+                    drawLineOfParticles(level, player.position(), targetEntity.position());
                     // Check if the targeted entity is an ItemEntity
                     if (targetEntity instanceof ItemEntity itemEntity) {
                         // Handle ItemEntity functionality
@@ -358,7 +365,7 @@ public class AnimatedItem extends Item implements GeoItem {
     }
 
     private void spawnTamedVexes(Level level, Player player) {
-        for (int i = 0; i < 3; i++) {
+        for (int i = 0; i < 5; i++) {
             // Spawn a Vex near the player
             TamedVex vex = new TamedVex(EntityType.VEX, level);
             vex.setPos(player.getX() + (i - 1) * 2.0, player.getY(), player.getZ());
@@ -371,6 +378,8 @@ public class AnimatedItem extends Item implements GeoItem {
             vex.targetSelector.addGoal(1, new RetaliateGoal(vex, player)); // Adding goal to retaliate
 
             level.addFreshEntity(vex); // Add the Vex to the world
+
+
 
         }
     }

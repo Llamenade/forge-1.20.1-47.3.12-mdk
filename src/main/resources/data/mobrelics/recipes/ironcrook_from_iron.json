@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "BBB",
+    "B B",
+    "  B"
+  ],
+  "result": {
+    "item": "mobrelics:ironcrook"
+  },
+  "show_notification": true
+}

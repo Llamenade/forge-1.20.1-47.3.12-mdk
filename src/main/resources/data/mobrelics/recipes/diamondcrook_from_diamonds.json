@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "pattern": [
+    "BBB",
+    "B B",
+    "  B"
+  ],
+  "result": {
+    "item": "mobrelics:diamondcrook"
+  },
+  "show_notification": true
+}

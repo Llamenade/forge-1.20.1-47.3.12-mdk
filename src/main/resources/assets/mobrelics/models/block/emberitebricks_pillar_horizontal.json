@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "mobrelics:block/emberitebricks_pillar_top",
+    "side": "mobrelics:block/emberitebricks_pillar"
+  }
+}

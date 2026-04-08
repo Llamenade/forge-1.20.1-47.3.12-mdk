@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "mobrelics:enderite"
+  },
+  "base": {
+    "item": "minecraft:netherite_leggings"
+  },
+  "result": {
+    "item": "mobrelics:enderite_leggings"
+  },
+  "template": {
+    "item": "mobrelics:enderiteupgrade"
+  }
+}

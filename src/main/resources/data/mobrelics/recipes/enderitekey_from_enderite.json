@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "mobrelics:enderiteblock"
+    },
+    "E": {
+      "item": "mobrelics:enderite"
+    },
+    "pattern": [
+      "  E",
+      " E ",
+      "B  "
+    ],
+    "result": {
+      "item": "mobrelics:enderitekey"
+    },
+    "show_notification": true
+  }
+}

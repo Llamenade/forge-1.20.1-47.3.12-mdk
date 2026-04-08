@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "mobrelics:enderite"
+  },
+  "base": {
+    "item": "minecraft:netherite_shovel"
+  },
+  "result": {
+    "item": "mobrelics:enderite_shovel"
+  },
+  "template": {
+    "item": "mobrelics:enderiteupgrade"
+  }
+}

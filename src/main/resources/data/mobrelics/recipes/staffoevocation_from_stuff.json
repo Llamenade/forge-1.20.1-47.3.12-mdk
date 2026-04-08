@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:totem_of_undying"
+    },
+    "B": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "C": {
+      "item": "minecraft:stick"
+    },
+    "E": {
+      "item": "mobrelics:evokercharm"
+    }
+  },
+  "pattern": [
+    "BAB",
+    "BEB",
+    " C "
+  ],
+  "result": {
+    "item": "mobrelics:staffofevocation"
+  },
+  "show_notification": true
+}

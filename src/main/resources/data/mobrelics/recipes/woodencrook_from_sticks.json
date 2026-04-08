@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "BBB",
+    "B B",
+    "  B"
+  ],
+  "result": {
+    "item": "mobrelics:woodencrook"
+  },
+  "show_notification": true
+}

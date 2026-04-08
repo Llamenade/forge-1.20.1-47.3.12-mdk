@@ -1,0 +1,18 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "mobrelics:item/bubblegumgun3d"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "mobrelics:item/bubblegumgun2d"
+    },
+    "ground": {
+      "parent": "mobrelics:item/bubblegumgun2d"
+    },
+    "fixed": {
+      "parent": "mobrelics:item/bubblegumgun2d"
+    }
+  }
+}

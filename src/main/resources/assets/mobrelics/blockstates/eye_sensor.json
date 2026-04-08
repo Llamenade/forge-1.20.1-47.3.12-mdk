@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=true": {
+      "model": "mobrelics:block/eye_sensor_powered"
+    },
+    "powered=false": {
+      "model": "mobrelics:block/eye_sensor"
+    }
+  }
+}

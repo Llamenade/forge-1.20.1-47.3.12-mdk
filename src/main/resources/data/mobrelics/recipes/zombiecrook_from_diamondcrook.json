@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:rotten_flesh"
+    },
+    "E": {
+      "item": "mobrelics:diamondcrook"
+    },
+    "R": {
+      "item": "mobrelics:villagerbrain"
+    }
+  },
+  "pattern": [
+    "BRB",
+    "BEB",
+    "BBB"
+  ],
+  "result": {
+    "item": "mobrelics:zombiecrook"
+  },
+  "show_notification": true
+}

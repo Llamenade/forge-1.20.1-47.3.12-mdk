@@ -1,0 +1,17 @@
+{
+  "type":"minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "mobrelics:emberite_nugget"
+    }
+  },
+  "result": {
+    "item": "mobrelics:emberite_scrap"
+  }
+}

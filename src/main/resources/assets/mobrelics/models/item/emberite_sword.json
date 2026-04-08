@@ -1,0 +1,18 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "mobrelics:item/emberite_sword3d"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "mobrelics:item/emberite_sword2d"
+    },
+    "ground": {
+      "parent": "mobrelics:item/emberite_sword2d"
+    },
+    "fixed": {
+      "parent": "mobrelics:item/emberite_sword2d"
+    }
+  }
+}

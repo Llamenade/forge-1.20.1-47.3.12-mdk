@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mobrelics:block/chunk_loader_block"
+    }
+  }
+}

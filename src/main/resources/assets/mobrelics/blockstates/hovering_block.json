@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mobrelics:block/hovering_block"
+    }
+  }
+}

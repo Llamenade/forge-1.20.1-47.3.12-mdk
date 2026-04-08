@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:ender_eye"
+    },
+    "E": {
+      "item": "minecraft:observer"
+    },
+    "R": {
+      "item": "mobrelics:enderite"
+    }
+  },
+  "pattern": [
+    "BRB",
+    "RER",
+    "BRB"
+  ],
+  "result": {
+    "item": "mobrelics:eye_sensor",
+    "count": 4
+  },
+  "show_notification": true
+}

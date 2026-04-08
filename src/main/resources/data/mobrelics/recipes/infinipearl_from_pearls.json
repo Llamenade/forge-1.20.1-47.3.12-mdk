@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:ender_pearl"
+    },
+    "E": {
+      "item": "minecraft:nether_star"
+    },
+    "R": {
+      "item": "mobrelics:enderite"
+    }
+  },
+  "pattern": [
+    "BRB",
+    "RER",
+    "BRB"
+  ],
+  "result": {
+    "item": "mobrelics:infinipearl"
+  },
+  "show_notification": true
+}
